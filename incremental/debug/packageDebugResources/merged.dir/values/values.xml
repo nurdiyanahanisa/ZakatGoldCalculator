@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="my_dark_background">#000000</color>
+    <color name="my_dark_primary">#720D5D</color>
+    <color name="my_dark_primaryDark">#4A6572</color>
+    <color name="my_dark_textcolor">#000000</color>
+    <color name="my_light_primary">#F4DA53</color>
+    <color name="my_light_primaryDark">#232F34</color>
+    <color name="my_light_textcolor">#ffffff</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="about_text">Zakat Gold Calculator is a simple and easy-to-use app designed to help users calculate their zakat on gold accurately. Stay informed about your zakat obligations and manage your contributions with ease. </string>
+    <string name="app_name">Zakat Gold Calculator</string>
+    <string name="copyright">© 2025 Zakat Gold Calculator. All rights reserved.</string>
+    <string name="github">Visit our GitHub Page</string>
+    <style name="Base.Theme.ZakatGoldCalculator" parent="Theme.Material3.DayNight.NoActionBar">
+        
+         <item name="colorPrimary">@color/my_light_primary</item>
+        <item name="colorPrimaryDark">@color/my_light_primaryDark</item>
+        <item name="android:textColorPrimary">@color/my_light_textcolor</item>
+        <item name="popupTheme">@style/PopupTheme.Light</item>
+
+
+
+
+
+
+    </style>
+    <style name="PopupTheme.Light" parent="ThemeOverlay.Material3.Light"/>
+    <style name="Theme.ZakatGoldCalculator" parent="Base.Theme.ZakatGoldCalculator"/>
+</resources>
